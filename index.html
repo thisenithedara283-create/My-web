@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wanderlight Travels</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="nav">
+    <a href="#home" class="logo">Wanderlight</a>
+    <nav>
+      <a href="#destinations">Destinations</a>
+      <a href="#why-us">Why us</a>
+      <a href="#packages">Packages</a>
+      <a href="#contact" class="btn btn-small">Book now</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1800&q=80" alt="Tropical beach with turquoise water">
+    <div class="hero-text">
+      <h1>Your next story starts at the airport gate.</h1>
+      <p>Hand-planned trips to beaches, mountains and cities, with a real person to call when you need us.</p>
+      <a href="#destinations" class="btn">See destinations</a>
+    </div>
+  </section>
+
+  <!-- Destinations -->
+  <section class="section" id="destinations">
+    <h2>Where do you want to wake up?</h2>
+    <p class="lead">Six places our travelers keep coming back from.</p>
+
+    <div class="grid">
+      <article class="card tall">
+        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=80" alt="Rice terraces and temple in Bali">
+        <div class="card-info"><h3>Bali</h3><p>Temples, rice terraces, surf</p></div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=900&q=80" alt="Eiffel Tower in Paris">
+        <div class="card-info"><h3>Paris</h3><p>Cafés, art, long evenings</p></div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=900&q=80" alt="White buildings in Santorini">
+        <div class="card-info"><h3>Santorini</h3><p>Sunsets over the caldera</p></div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=900&q=80" alt="Overwater villas in the Maldives">
+        <div class="card-info"><h3>Maldives</h3><p>Overwater villas, calm lagoons</p></div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=900&q=80" alt="Snowy mountain peaks in the Alps">
+        <div class="card-info"><h3>Swiss Alps</h3><p>Scenic trains, hiking, snow</p></div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=900&q=80" alt="Tokyo street at night with neon signs">
+        <div class="card-info"><h3>Tokyo</h3><p>Food, neon, quiet shrines</p></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Why us -->
+  <section class="section alt" id="why-us">
+    <h2>Why travel with us</h2>
+    <div class="features">
+      <div>
+        <h3>Plans built around you</h3>
+        <p>Tell us your pace and budget. We shape the route, hotels and activities to match.</p>
+      </div>
+      <div>
+        <h3>One price, no surprises</h3>
+        <p>Flights, stays and transfers are quoted upfront, so the number you see is the number you pay.</p>
+      </div>
+      <div>
+        <h3>Help while you're away</h3>
+        <p>Missed connection or lost bag? Call our support line any hour and we'll sort it out.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Packages -->
+  <section class="section" id="packages">
+    <h2>Popular packages</h2>
+    <div class="packages">
+      <div class="package">
+        <h3>Island Escape</h3>
+        <p class="meta">5 nights · Bali</p>
+        <p>Beach villa, temple tour and a cooking class.</p>
+        <p class="price">From $749</p>
+        <a href="#contact" class="btn btn-outline">Ask about this trip</a>
+      </div>
+      <div class="package featured">
+        <h3>Honeymoon Retreat</h3>
+        <p class="meta">7 nights · Maldives</p>
+        <p>Overwater villa, private dinners and snorkeling.</p>
+        <p class="price">From $1,899</p>
+        <a href="#contact" class="btn">Ask about this trip</a>
+      </div>
+      <div class="package">
+        <h3>City Lights</h3>
+        <p class="meta">6 nights · Tokyo</p>
+        <p>Central hotel, rail pass and a guided food walk.</p>
+        <p class="price">From $1,299</p>
+        <a href="#contact" class="btn btn-outline">Ask about this trip</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact">
+    <div class="contact-box">
+      <h2>Tell us where you'd like to go</h2>
+      <p>We reply within one working day with a first plan.</p>
+      <form action="#" method="post">
+        <input type="text" name="name" placeholder="Your name" required>
+        <input type="email" name="email" placeholder="Email address" required>
+        <input type="text" name="destination" placeholder="Where to?">
+        <textarea name="message" rows="4" placeholder="Dates, number of travelers, anything else"></textarea>
+        <button type="submit" class="btn">Send request</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 Wanderlight Travels</p>
+    <p>hello@wanderlight.example · +94 11 234 5678</p>
+  </footer>
+
+</body>
+</html>
